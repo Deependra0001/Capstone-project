@@ -1,0 +1,209 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:#0a4d68;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:white;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin-left:20px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+}
+
+.navbar a:hover{
+    color:#ffd700;
+}
+
+/* Hero */
+
+.hero{
+    height:80vh;
+    background:url("https://picsum.photos/1200/600") center/cover;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.btn{
+    background:#ff9800;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    margin-top:15px;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#e68900;
+}
+
+/* Grid */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card button{
+    padding:10px 15px;
+    margin-top:10px;
+    border:none;
+    background:#0a4d68;
+    color:white;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#06384b;
+}
+
+/* Testimonials */
+
+.testimonial-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:20px;
+}
+
+.testimonial{
+    background:#f4f4f4;
+    padding:20px;
+    width:250px;
+}
+
+/* Table */
+
+table{
+    width:90%;
+    margin:20px auto;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid #ddd;
+}
+
+th,td{
+    padding:12px;
+    text-align:center;
+}
+
+/* Form */
+
+.form-section{
+    width:80%;
+    margin:auto;
+    padding:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input,
+textarea,
+select{
+    padding:10px;
+}
+
+form button{
+    padding:10px;
+    background:#0a4d68;
+    color:white;
+    border:none;
+}
+
+.faq{
+    width:80%;
+    margin:20px auto;
+}
+
+details{
+    margin:10px 0;
+}
+
+/* Footer */
+
+footer{
+    background:#0a4d68;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+.center{
+    text-align:center;
+    margin-top:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .navbar ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .testimonial-container{
+        flex-direction:column;
+        align-items:center;
+    }
+}
